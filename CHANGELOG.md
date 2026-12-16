@@ -6,8 +6,34 @@ Please check
 [GitHub](https://github.com/xpack-3rd-party/segger-rtt-xpack/issues/)
 and close existing issues and pull requests.
 
+## 2026-12-16
+
+- bc7b273 prepare the next release
+- 9713f44 regenerate top commons
+- 78160dc cmake template: put message() on its own line
+- 8318f35 package.json: restore the lost metadata
+- 6511b22 rename the CMake targets
+- 866364b regenerate top commons
+
+## 2026-12-11
+
+- efa78b2 update the copyright notices to 2026
+
+## 2025-09-26
+
+- 39cc5c8 README updated
+
+## 2025-09-24
+
+- b2d0551 README update
+- 1482f6f add SEGGER_RTT_Conf.h as template
+- b154c2d README update
+
 ## 2025-09-11
 
+- 518ac72 package.json add postversion
+- c6ce19f 8.56.1-2
+- 5ebed79 prepare 8.56.1-2
 * prepare 8.56.1-2
 * eb7ba02 add include/SEGGER_RTT_ConfDefaults.h
 
