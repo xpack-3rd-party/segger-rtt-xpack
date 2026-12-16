@@ -1,0 +1,24 @@
+{
+  "minimumXpmakeRequired": "0.0.0",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2022-2026 Liviu Ionescu",
+  "description": "SEGGER RTT",
+  "cdlComponents": [
+    {
+      "id": "xpack-segger.rtt",
+      "display": "SEGGER RTT",
+      "description": "SEGGER RTT",
+      "publicIncludeFolders": [
+        "RTT",
+        "include"
+      ],
+      "sourceFiles": [
+        "RTT/SEGGER_RTT.c",
+        "RTT/SEGGER_RTT_ASM_ARMv7M.S",
+        "src/diag/trace-segger-rtt.cpp"
+      ],
+      "publicDefines": [],
+      "dependencies": []
+    }
+  ]
+}
