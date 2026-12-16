@@ -28,7 +28,7 @@ Changes:
 The easiest method to install the library into a project is via `xpm`:
 
 ```sh
-xpm install github:xpack-3rd-party/segger-rtt-xpack#v8.56.1-2
+xpm install github:xpack-3rd-party/segger-rtt-xpack#v8.56.1-3
 ```
 
 ### Template files
