@@ -2,15 +2,26 @@
   "name": "@xpack-segger/rtt",
   "version": "8.56.1-2",
   "description": "A source library with SEGGER RTT support",
+  "keywords": [
+    "xpack"
+  ],
   "license": "MIT",
   "author": {
     "name": "Liviu Ionescu",
     "email": "ilg@livius.net",
     "url": "https://github.com/ilg-ul"
   },
+  "contributors": [
+    {
+      "name": "SEGGER Microcontroller GmbH & Co. KG",
+      "email": "support@segger.com",
+      "url": "https://www.segger.com/"
+    }
+  ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/xpack-3rd-party/segger-rtt-xpack.git"
+    "url": "git+https://github.com/xpack-3rd-party/segger-rtt-xpack.git",
+    "upstreamUrl": "https://github.com/SEGGERMicro/RTT.git"
   },
   "homepage": "https://github.com/xpack-3rd-party/segger-rtt-xpack#readme",
   "bugs": {
