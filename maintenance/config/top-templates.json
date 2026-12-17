@@ -1,6 +1,6 @@
 {
   "descriptiveName": "SEGGER RTT",
-  "permalinkName": "segger-rtt",
+  "permalinkName": "segger-rtt-xpack",
   "preferredName": "SEGGER RTT",
   "clangFormatIgnore": [
     "include/**"
