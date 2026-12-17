@@ -6,8 +6,17 @@ Please check
 [GitHub](https://github.com/xpack-3rd-party/segger-rtt-xpack/issues/)
 and close existing issues and pull requests.
 
+## 2026-12-17
+
+- 45d6121 package.json: align the description and npm-pack
+- 23e5779 top-templates.json: set the permalink name
+- 3c205e8 regenerate top commons
+- 6718956 regenerate top commons
+
 ## 2026-12-16
 
+- 537c840 CHANGELOG: update
+- 6981178 regenerate top commons
 - bc7b273 prepare the next release
 - 9713f44 regenerate top commons
 - 78160dc cmake template: put message() on its own line
