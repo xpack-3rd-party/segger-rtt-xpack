@@ -8,6 +8,7 @@ and close existing issues and pull requests.
 
 ## 2026-12-17
 
+- feb8ea1 keep the change log in CHANGELOG-XPACK.md
 - 45d6121 package.json: align the description and npm-pack
 - 23e5779 top-templates.json: set the permalink name
 - 3c205e8 regenerate top commons
